@@ -1,0 +1,150 @@
+.desktop {
+  background-color: #fff0f0;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  top: 3px;
+  left: 0;
+  width: 1440px;
+  height: 152px;
+  background-color: #fde4e4e0;
+}
+
+.desktop .img {
+  position: absolute;
+  top: 19px;
+  left: 30px;
+  width: 114px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.desktop .home {
+  position: absolute;
+  top: 62px;
+  left: 217px;
+  width: 163px;
+  height: 45px;
+}
+
+.desktop .collection {
+  position: absolute;
+  top: 59px;
+  left: 478px;
+  width: 278px;
+  height: 50px;
+}
+
+.desktop .div {
+  position: absolute;
+  top: 41px;
+  left: 878px;
+  width: 472px;
+  height: 75px;
+  background-color: #fbcece;
+  border-radius: 20px;
+  opacity: 0.5;
+}
+
+.desktop .about-us {
+  position: absolute;
+  top: 63px;
+  left: 981px;
+  width: 264px;
+  height: 45px;
+}
+
+.desktop .rectangle-2 {
+  position: absolute;
+  top: 157px;
+  left: 0;
+  width: 1440px;
+  height: 867px;
+  object-fit: cover;
+}
+
+.desktop .rectangle-3 {
+  position: absolute;
+  top: 716px;
+  left: 640px;
+  width: 476px;
+  height: 92px;
+  background-color: #fdbaba;
+  border-radius: 50px;
+}
+
+.desktop .line {
+  top: 148px;
+  height: 7px;
+  position: absolute;
+  left: 0;
+  width: 1440px;
+}
+
+.desktop .shop-now {
+  position: absolute;
+  top: 734px;
+  left: 738px;
+  width: 298px;
+  height: 59px;
+}
+
+.desktop .line-2 {
+  top: 1010px;
+  height: 14px;
+  position: absolute;
+  left: 0;
+  width: 1440px;
+}
+
+.desktop {
+  background-color: #ffdbdb;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.desktop .rectangle {
+  top: 0;
+  height: 131px;
+  background-color: #f9e5e5;
+  position: absolute;
+  left: 0;
+  width: 1440px;
+}
+
+.desktop .best-sellers {
+  position: absolute;
+  top: 5px;
+  left: 415px;
+  width: 609px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #e69797;
+  font-size: 96px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .line {
+  position: absolute;
+  top: 124px;
+  left: 0;
+  width: 1440px;
+  height: 13px;
+}
+
+.desktop .img {
+  top: 131px;
+  height: 881px;
+  object-fit: cover;
+  position: absolute;
+  left: 0;
+  width: 1440px;
+}
